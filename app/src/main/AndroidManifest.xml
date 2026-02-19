@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Permissions -->
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.CALL_PHONE" />
+
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+    <uses-feature android:name="android.hardware.telephony" android:required="false" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.QuanLyVayVon"
+        tools:targetApi="31">
+
+        <!-- MainActivity - Màn hình Login -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- LoanTypeActivity - Quản lý loại khoản vay -->
+        <activity
+            android:name=".LoanTypeActivity"
+            android:exported="false"
+            android:label="@string/loan_type_management"
+            android:parentActivityName=".MainActivity" />
+
+        <!-- LoanListActivity - Danh sách khoản vay -->
+        <activity
+            android:name=".LoanListActivity"
+            android:exported="false"
+            android:label="@string/loan_management"
+            android:parentActivityName=".LoanTypeActivity" />
+
+        <!-- LoanFormActivity - Form thêm/sửa khoản vay -->
+        <activity
+            android:name=".LoanFormActivity"
+            android:exported="false"
+            android:label="@string/loan_details"
+            android:parentActivityName=".LoanListActivity"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- AboutActivity - Giới thiệu -->
+        <activity
+            android:name=".AboutActivity"
+            android:exported="false"
+            android:label="@string/menu_about"
+            android:parentActivityName=".LoanListActivity" />
+
+        <!-- FileProvider for Camera -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="vn.edu.stu.quanlyvayvon.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="AIzaSyAjkHvUB5j7FSRms3CoO8HqergAAJGyiOY" />
+
+    </application>
+
+</manifest>

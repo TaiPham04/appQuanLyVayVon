@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/menu_loan_type"
+        android:icon="@android:drawable/ic_menu_agenda"
+        android:title="@string/menu_loan_type"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_loans"
+        android:icon="@android:drawable/ic_menu_manage"
+        android:title="@string/menu_loans"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_about"
+        android:icon="@android:drawable/ic_menu_info_details"
+        android:title="@string/menu_about"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_logout"
+        android:icon="@android:drawable/ic_lock_power_off"
+        android:title="@string/menu_logout"
+        app:showAsAction="never" />
+
+</menu>

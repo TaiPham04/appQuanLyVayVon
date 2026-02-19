@@ -1,0 +1,70 @@
+<resources>
+    <string name="app_name">Quản Lý Vay Vốn</string>
+
+    <!-- Login Screen -->
+    <string name="loan_management">Quản Lý Vay Vốn</string>
+    <string name="login_subtitle">Đăng nhập để tiếp tục</string>
+    <string name="username">Tên đăng nhập</string>
+    <string name="password">Mật khẩu</string>
+    <string name="login">Đăng nhập</string>
+    <string name="app_logo">Logo ứng dụng</string>
+    <string name="app_version">Phiên bản 1.0.0</string>
+
+    <!-- Login Messages -->
+    <string name="error_empty_username">Vui lòng nhập tên đăng nhập</string>
+    <string name="error_empty_password">Vui lòng nhập mật khẩu</string>
+    <string name="login_success">Đăng nhập thành công!</string>
+    <string name="login_failed">Tên đăng nhập hoặc mật khẩu không đúng!</string>
+
+    <!-- Common -->
+    <string name="yes">Có</string>
+    <string name="no">Không</string>
+    <string name="cancel">Hủy</string>
+    <string name="save">Lưu</string>
+    <string name="delete">Xóa</string>
+    <string name="edit">Sửa</string>
+    <string name="add">Thêm</string>
+    <string name="confirm">Xác nhận</string>
+
+
+
+    <!-- Loan Type Screen -->
+    <string name="loan_type_management">Quản Lý Loại Khoản Vay</string>
+    <string name="loan_type_form_title">QUẢN LÝ LOẠI</string>
+    <string name="type_id">Mã loại</string>
+    <string name="type_name">Tên loại</string>
+    <string name="clear">Xóa trắng</string>
+    <string name="loan_type_icon">Icon loại khoản vay</string>
+
+    <!-- Messages -->
+    <string name="error_empty_type_name">Vui lòng nhập tên loại</string>
+    <string name="add_success">Thêm thành công!</string>
+    <string name="update_success">Cập nhật thành công!</string>
+    <string name="delete_success">Xóa thành công!</string>
+    <string name="error_add">Thêm thất bại!</string>
+    <string name="error_update">Cập nhật thất bại!</string>
+    <string name="error_delete">Xóa thất bại!</string>
+    <string name="confirm_delete">Xác nhận xóa</string>
+    <string name="confirm_delete_message">Bạn có chắc chắn muốn xóa loại khoản vay này?</string>
+    <string name="cannot_delete_used">Không thể xóa! Loại khoản vay đang được sử dụng.</string>
+
+
+    <!-- Loan Screen -->
+    <string name="loan_list">Danh Sách Khoản Vay</string>
+    <string name="loan_id">Mã khoản vay</string>
+<!--    <string name="loan_management">Quản Lý Khoản Vay</string>-->
+    <string name="customer_name">Tên khách hàng</string>
+    <string name="loan_amount">Số tiền vay</string>
+    <string name="interest_rate">Lãi suất (%)</string>
+    <string name="loan_type">Loại khoản vay</string>
+    <string name="choose_image">Chọn ảnh</string>
+    <string name="add_loan">Thêm khoản vay</string>
+    <string name="loan_details">Chi tiết khoản vay</string>
+    <string name="loan_info">Thông tin khoản vay</string>
+
+    <!-- Menu -->
+    <string name="menu_loan_type">Loại khoản vay</string>
+    <string name="menu_loans">Khoản vay</string>
+    <string name="menu_about">Giới thiệu</string>
+    <string name="menu_logout">Đăng xuất</string>
+</resources>
